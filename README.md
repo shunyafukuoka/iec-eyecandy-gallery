@@ -8,3 +8,10 @@ Select the most captivating visual among 9 candidates—each encoded by **20 gen
 - **Photosensitivity Considerations:** Restricts beat frequency to real-time intervals of `>= 0.35s` (< 3 Hz) with a fixed dark background and bounded luminance shifts.
 
 > **Note:** While designed to minimize flash intensity, complete safety is not guaranteed. Please exercise caution if you are sensitive to flashing visuals.
+
+## License
+
+MIT License. See [LICENSE](LICENSE).
+
+`studio.html` is a modified version of IEC Studio from [ALifeCoreStudio](https://github.com/reijiszk/ALifeCoreStudio) by Reiji Suzuki, used under the MIT License.  
+Copyright (c) 2026 Reiji Suzuki
